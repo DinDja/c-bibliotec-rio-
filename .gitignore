@@ -1,0 +1,14 @@
+vcpkg_installed/
+vcpkg/
+build/
+bin/
+obj/
+out/
+.vs/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.res
+*.csv
+*.json
